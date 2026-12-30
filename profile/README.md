@@ -13,3 +13,5 @@ Tecnología al servicio de las personas. Creamos herramientas intuitivas, confia
 - [Instagram · @torosense](https://www.instagram.com/torosense/)
 - [TikTok · @torosense](https://www.tiktok.com/@torosense)
 - [WhatsApp · +54 9 11 3772-1049](https://wa.me/5491137721049)
+- [LinkedIn · TORO SENSE](https://www.linkedin.com/company/torosense/)
+- [YouTube · @torosense](https://www.youtube.com/@torosense)
